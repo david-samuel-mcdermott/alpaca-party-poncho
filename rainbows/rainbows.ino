@@ -33,6 +33,7 @@ void rainbowCycle() {
   for (int i = 0; i < LED_COUNT; i++) {
     int pixelHue = (i * 256 / LED_COUNT + j) & 0xFF;
     uint32_t color = strip_left.gamma32(strip_left.ColorHSV(pixelHue * 256));
+
     strip_left.setPixelColor(i, color);
     strip_right.setPixelColor(i, color);
   }
